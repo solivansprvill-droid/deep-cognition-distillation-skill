@@ -1,0 +1,4 @@
+interface:
+  display_name: "深度认知提炼"
+  short_description: "核验关键证据，比较历史类比与未来情景，支持决策和后续复盘"
+  default_prompt: "请用 $deep-cognition-distillation 分析我的选择，找出最强反例并给出改判条件。"
