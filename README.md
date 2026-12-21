@@ -55,7 +55,6 @@ python3 scripts/journal.py --db ~/.dcd/demo.sqlite3 history search-pilot
 
 [旧版文件](深度认知提炼-SKILL-v1.1.md)原样保留，便于复现。V3.0 的[经典模板](templates/analysis.md)补齐了旧版缺失的标题字段。
 
-> 说明：V1.1 根据 X 上公开截图（@kylewmi 使用「深度认知提炼-SKILL-v1.1.md」分析日本「失去的三十年」）中展示的结构复刻补全——四层递进、编号规律的固定写法、图表与「底层规律：」收束格式均来自截图；正文为重新撰写，并非原作者未公开的原文件。原帖未提供下载链接。
 
 ## License
 

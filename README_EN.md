@@ -31,4 +31,4 @@ Expect two revisions. Reviews must reference the latest revision. A null review_
 
 Run `python3 -m unittest discover -s evals -v` for journal tests. See [manual scenarios](evals/scenarios.md) for separate behavioral checks.
 
-V1.1 reconstructed the structure seen in public screenshots from @kylewmi with newly written text. The [legacy file](深度认知提炼-SKILL-v1.1.md) remains available. [MIT license](LICENSE).
+The [legacy V1.1 file](深度认知提炼-SKILL-v1.1.md) remains available. [MIT license](LICENSE).
